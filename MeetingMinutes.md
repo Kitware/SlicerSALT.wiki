@@ -1,1 +1,1 @@
-* 01-05-2017 Kick-off meeting
+* [01 - 05 - 2017 Kick-off meeting](https://github.com/Kitware/slicerSALT/wiki/01-05-2017-Kick-off-meeting)
