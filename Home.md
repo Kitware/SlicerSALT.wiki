@@ -1,4 +1,4 @@
-# Welcome to the Shape-AnaLysis-Toolbox-SALT wiki!
+# Welcome to the Shape AnaLysis Toolbox wiki!
 ---
 
 ## Outline
