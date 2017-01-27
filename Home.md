@@ -51,5 +51,5 @@
 [Slicer developer FAQ]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/FAQ
 [Slicer Style Guidelines]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/Style_Guide
 [Slicer Extension]: https://www.slicer.org/wiki/Documentation/4.6/FAQ/Extensions
-[Slicer Extension FAQ]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/FAQ/Extensions
+[Slicer Extension Developer FAQ]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/FAQ/Extensions
 [Step-by-step: How to create, publish and distribute an extension]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/Tutorials/BuildTestPackageDistributeExtensions
