@@ -11,10 +11,10 @@
 ## New developer checklist
 * Create an account on [GitHub](https://github.com/)
 * [Sign up](http://massmail.spl.harvard.edu/mailman/listinfo/slicer-devel) on Slicer mailing list
-* Scan through the [README.md]() and [CONTRIBUTING.md]() files for slicerSALT 
+* Scan through the [README.md][] and [CONTRIBUTING.md][] files for slicerSALT 
 * Scan through the [Slicer Style Guidelines]
-* Follow step-by-step instructions on [README.md]() to build slicerSALT
-* Contribute using instructions and guidelines on [CONTRIBUTING.md]()
+* Follow step-by-step instructions on [README.md][] to build slicerSALT
+* Contribute using instructions and guidelines on [CONTRIBUTING.md][]
 
 ## Slicer Resources for Developers
 
@@ -37,6 +37,8 @@
 
 ## Known problems
 
+[CONTRIBUTING.md]: https://github.com/Kitware/slicerSALT/blob/master/CONTRIBUTING.md
+[README.md]: https://github.com/Kitware/slicerSALT/blob/master/README.md
 [Programming in Slicer tutorial]: https://www.slicer.org/w/images/0/0f/Slicer4_ProgrammingTutorial_SPujol-SPieper.pdf
 [Slicer how-to's]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/Tutorials 
 [Slicer/SPT debugging guide]: https://www.slicer.org/wiki/Documentation/Nightly/Developers/Tutorials/Debugging
